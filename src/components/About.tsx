@@ -43,7 +43,7 @@ export default function About() {
             </p>
 
             <p>
-              Beyond coding, I&apos;m committed to knowledge sharing—having tutored web programming courses and served 
+              Beyond coding, I&apos;m committed to knowledge sharing: I have tutored web programming courses and served 
               as a certified interviewer. I&apos;m thrive in collaborative environments where I can contribute to both 
               technical innovation and team growth.
             </p>

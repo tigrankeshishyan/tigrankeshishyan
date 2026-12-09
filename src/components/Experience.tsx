@@ -51,7 +51,7 @@ export default function Experience() {
                   <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 p-4 sm:p-6 md:p-8 border border-gray-200 dark:border-gray-700">
                     <div className="flex flex-col items-start">
                       <span className="text-xs sm:text-sm font-semibold text-primary-light dark:text-primary-dark mb-2">
-                        {formatDate(exp.startDate)} - {formatDate(exp.endDate)}
+                        {formatDate(exp.startDate)} to {formatDate(exp.endDate)}
                       </span>
                       <h3 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white mb-1">
                         {exp.role}
@@ -63,10 +63,7 @@ export default function Experience() {
 
                     <ul className="space-y-2 mb-4 text-sm sm:text-base text-gray-700 dark:text-gray-300 text-left">
                       {exp.highlights.map((highlight, i) => (
-                        <li key={i} className="flex items-start">
-                          <span className="text-primary-light dark:text-primary-dark mr-2 mt-0.5 flex-shrink-0">•</span>
-                          <span>{highlight}</span>
-                        </li>
+                        <li key={i}>{highlight}</li>
                       ))}
                     </ul>
 
