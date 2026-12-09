@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { ThemeProvider } from '@/components/ThemeProvider';
 
 export const metadata: Metadata = {
-  title: 'Tigran Keshishyan - Senior Software Engineer',
+  title: 'Tigran Keshishyan · Senior Software Engineer',
   description: 'Senior Software Engineer specializing in React, TypeScript, and modern web technologies. Based in Dubai, UAE.',
   keywords: ['Software Engineer', 'React', 'TypeScript', 'Frontend Developer', 'Web Development', 'Dubai'],
   authors: [{ name: 'Tigran Keshishyan' }],
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://tigrankeshishyan.github.io',
     siteName: 'Tigran Keshishyan Portfolio',
-    title: 'Tigran Keshishyan - Senior Software Engineer',
+    title: 'Tigran Keshishyan · Senior Software Engineer',
     description: 'Senior Software Engineer specializing in React, TypeScript, and modern web technologies.',
     images: [
       {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Tigran Keshishyan - Senior Software Engineer',
+    title: 'Tigran Keshishyan · Senior Software Engineer',
     description: 'Senior Software Engineer specializing in React, TypeScript, and modern web technologies.',
     images: ['/og-image.png'],
   },
